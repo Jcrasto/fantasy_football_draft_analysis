@@ -1,0 +1,20 @@
+I have a list of files in an object called "file_list". The file names are like "dir/FantasyPros_2025_Draft_ALL_Rankings - MockDraft1.csv"
+Each of the csv files has the columns:
+pos,player,cost,bye
+Give me code to read each of these csv files into a pandas dataframe, separate the MockDraftX from the filename and change the column name "cost" to "mockdraftx" and then merge them all on pos and player
+drop the bye column
+
+I have a csv file called "FantasyPros_2025_Draft_ALL_Rankings.csv" and one called "mock_draft_output.csv".
+The all rankings file has columns: "RK",TIERS,"PLAYER NAME",TEAM,"POS","BYE WEEK","SOS SEASON","ECR VS. ADP"
+and the mock draft output file has columns: pos,player,mockdraft2,mockdraft1,average_cost
+Give me code to read both of these files as dataframes, keep them in memory. Then give me a cli tool in a while loop to just keep entering last names and output the rows of the dataframes that match the "player" and "PLAYER NAME" columns.
+First show me the df of the mockdraft output and then show me the output of the rankings file
+
+
+Use this csv of mock draft outputs and this csv of rankings by position
+give me a guideline based on a $200 max budget of how I should build a team with a QB, 2 RBS, 2 WR, 1 WR/TE, 1 FLEX (RB/WR/TE), a D/ST, and 5 Bench spots.
+If the player does not appear in the mock draft assume they can be gotten for under $5
+Output should be table formats with recommended spend per position. All positions must be filled but some can be $1 budget based on value and depth
+
+Change this code so that it still processes the files that are named like: FantasyPros_2025_Draft_ALL_Rankings - MockDraft1.csv
+with MockDraft in the name. Then there is one file called: FantasyPros_2025_Draft_ALL_Rankings - ActualDraft.csv and you should add a column like that but do not use that column to calculate the average

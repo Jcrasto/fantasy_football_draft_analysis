@@ -1,0 +1,206 @@
+pos,player,mockdraft2,mockdraft3,mockdraft1,~`pos,actualdraft,average_cost
+['WR'],J. Chase,83.0,90.0,85.0,WR,76.0,86.0
+['WR'],J. Jefferson,87.0,84.0,84.0,WR,67.0,85.0
+['RB'],B. Robinson,84.0,90.0,81.0,RB,82.0,85.0
+['RB'],S. Barkley,84.0,80.0,87.0,RB,65.0,83.66666666666667
+['RB'],J. Gibbs,83.0,87.0,81.0,RB,66.0,83.66666666666667
+['WR'],C. Lamb,85.0,85.0,79.0,WR,58.0,83.0
+['WR'],P. Nacua,83.0,82.0,77.0,WR,47.0,80.66666666666667
+['WR'],M. Nabers,83.0,78.0,79.0,WR,56.0,80.0
+['RB'],C. McCaffrey,79.0,75.0,81.0,RB,63.0,78.33333333333333
+['WR'],A. St. Brown,79.0,77.0,73.0,,,76.33333333333333
+['RB'],A. Jeanty,76.0,75.0,69.0,RB,55.0,73.33333333333333
+['RB'],D. Achane,71.0,72.0,71.0,RB,44.0,71.33333333333333
+['RB'],D. Achane,71.0,72.0,71.0,RB,44.0,71.33333333333333
+['WR'],N. Collins,72.0,72.0,62.0,WR,55.0,68.66666666666667
+['WR'],B. Thomas Jr.,62.0,68.0,62.0,WR,44.0,64.0
+['WR'],A. Brown,62.0,65.0,61.0,WR,38.0,62.666666666666664
+['WR'],D. London,62.0,63.0,53.0,WR,39.0,59.333333333333336
+['RB'],J. Taylor,58.0,52.0,59.0,RB,42.0,56.333333333333336
+['RB'],J. Taylor,58.0,52.0,59.0,RB,42.0,56.333333333333336
+['RB'],D. Henry,56.0,50.0,53.0,RB,60.0,53.0
+['WR/TE'],B. Bowers,52.0,50.0,54.0,WR/TE,17.0,52.0
+['RB'],J. Jacobs,51.0,52.0,52.0,RB,42.0,51.666666666666664
+"['WR/TE', 'FLEX']",T. McBride,51.0,48.0,55.0,WR/TE,7.0,51.333333333333336
+['RB'],B. Irving,46.0,49.0,49.0,RB,39.0,48.0
+['RB'],C. Brown,49.0,44.0,50.0,RB,36.0,47.666666666666664
+['WR'],T. Higgins,47.0,46.0,45.0,WR,23.0,46.0
+['WR'],L. McConkey,46.0,46.0,41.0,WR,37.0,44.333333333333336
+['WR'],L. McConkey,46.0,46.0,41.0,WR,37.0,44.333333333333336
+['WR/TE'],D. Adams,43.0,41.0,43.0,WR,28.0,42.333333333333336
+['QB'],L. Jackson,38.0,41.0,45.0,QB,30.0,41.333333333333336
+['WR'],T. Hill,40.0,45.0,38.0,WR/TE,35.0,41.0
+['QB'],J. Allen,40.0,38.0,42.0,QB,32.0,40.0
+"['QB', 'BE (QB)']",J. Daniels,32.0,34.0,41.0,,,35.666666666666664
+['QB'],J. Hurts,35.0,30.0,39.0,QB,21.0,34.666666666666664
+['QB'],J. Hurts,35.0,30.0,39.0,QB,21.0,34.666666666666664
+['RB'],J. Cook,37.0,32.0,35.0,RB,30.0,34.666666666666664
+['RB'],K. Williams,37.0,31.0,35.0,RB,35.0,34.333333333333336
+['WR'],G. Wilson,30.0,32.0,36.0,WR,32.0,32.666666666666664
+['WR'],T. McLaurin,33.0,29.0,33.0,WR/TE,25.0,31.666666666666668
+['WR'],J. Smith-Njigba,34.0,23.0,35.0,WR,23.0,30.666666666666668
+['QB'],J. Burrow,28.0,30.0,27.0,QB,17.0,28.333333333333332
+['WR/TE'],G. Kittle,28.0,26.0,30.0,,,28.0
+['RB'],O. Hampton,26.0,27.0,29.0,RB,30.0,27.333333333333332
+['RB'],A. Kamara,25.0,26.0,30.0,RB,27.0,27.0
+['FLEX'],J. Conner,22.0,29.0,30.0,RB,26.0,27.0
+['FLEX'],C. Hubbard,24.0,27.0,23.0,FLEX,25.0,24.666666666666668
+['FLEX'],C. Hubbard,24.0,27.0,23.0,FLEX,25.0,24.666666666666668
+['FLEX'],T. Henderson,24.0,24.0,24.0,RB,30.0,24.0
+['WR'],M. Evans,22.0,21.0,21.0,WR,29.0,21.333333333333332
+['RB'],K. Walker III,21.0,20.0,21.0,,,20.666666666666668
+['WR'],M. Harrison Jr.,20.0,19.0,19.0,WR,27.0,19.333333333333332
+['BE (WR)'],R. Rice,11.0,19.0,20.0,WR/TE,10.0,16.666666666666668
+['WR/TE'],X. Worthy,12.0,19.0,15.0,WR,23.0,15.333333333333334
+"['WR/TE', 'BE (WR)']",D. Metcalf,14.0,16.0,15.0,,,15.0
+['FLEX'],Z. Flowers,12.0,16.0,11.0,WR,15.0,13.0
+['RB'],B. Hall,12.0,13.0,14.0,RB,21.0,13.0
+['FLEX'],D. Moore,11.0,11.0,13.0,WR,18.0,11.666666666666666
+['BE (WR)'],C. Sutton,10.0,11.0,14.0,WR,24.0,11.666666666666666
+"['RB', 'BE (RB)']",D. Swift,12.0,11.0,12.0,RB,23.0,11.666666666666666
+['WR/TE'],C. Ridley,10.0,8.0,16.0,,,11.333333333333334
+['WR'],D. Smith,8.0,12.0,11.0,WR,18.0,10.333333333333334
+"['BE (WR)', 'WR']",J. Jeudy,2.0,11.0,9.0,WR/TE,17.0,7.333333333333333
+['WR/TE'],J. Waddle,8.0,6.0,3.0,WR,15.0,5.666666666666667
+['WR'],G. Pickens,5.0,6.0,6.0,FLEX,14.0,5.666666666666667
+['QB'],P. Mahomes,11.0,2.0,4.0,QB,25.0,5.666666666666667
+[],B. Mayfield,7.0,4.0,,QB,4.0,5.5
+"['BE (WR)', 'WR/TE']",J. Williams,7.0,6.0,3.0,WR/TE,12.0,5.333333333333333
+"['BE (WR)', 'RB']",J. Williams,7.0,6.0,1.0,WR/TE,12.0,4.666666666666667
+['FLEX'],S. LaPorta,3.0,5.0,4.0,WR/TE,2.0,4.0
+[],T. Hunter,4.0,3.0,,FLEX,5.0,3.5
+['WR/TE'],R. Odunze,2.0,5.0,2.0,WR/TE,13.0,3.0
+"['BE (RB)', 'RB']",D. Montgomery,2.0,4.0,2.0,FLEX,17.0,2.6666666666666665
+"['FLEX', 'WR']",T. McMillan,2.0,3.0,2.0,,,2.3333333333333335
+['RB'],A. Jones Sr.,2.0,3.0,1.0,,,2.0
+['FLEX'],T. Pollard,2.0,1.0,2.0,RB,16.0,1.6666666666666667
+"['WR/TE', 'FLEX']",T. Hockenson,2.0,,1.0,WR/TE,4.0,1.5
+"['WR/TE', 'FLEX']",T. Hockenson,2.0,,1.0,WR/TE,4.0,1.5
+"['RB', 'BE (RB)']",C. Skattebo,,1.0,1.0,,,1.0
+['WR'],C. Olave,1.0,1.0,1.0,WR,6.0,1.0
+"['WR', 'FLEX']",C. Kupp,1.0,1.0,1.0,FLEX,7.0,1.0
+['BE (TE)'],C. Loveland,,,1.0,,,1.0
+['BE (RB)'],B. Tuten,,,1.0,,,1.0
+['QB'],B. Purdy,1.0,1.0,1.0,QB,6.0,1.0
+['D/ST'],Broncos D/ST,,,1.0,D/ST,4.0,1.0
+['WR'],C. Godwin,1.0,1.0,1.0,FLEX,9.0,1.0
+['RB'],A. Ekeler,1.0,1.0,1.0,,,1.0
+['BE (WR)'],A. Thielen,,,1.0,,,1.0
+['BE (RB)'],B. Allen,,,1.0,,,1.0
+['QB'],B. Nix,1.0,1.0,1.0,,,1.0
+['BE (RB)'],J. Blue,,,1.0,,,1.0
+"['WR', 'WR/TE']",J. Addison,,1.0,1.0,,,1.0
+['BE (WR)'],D. Mooney,,1.0,1.0,,,1.0
+['BE (QB)'],C. Stroud,,,1.0,,,1.0
+['RB'],J. Warren,1.0,1.0,1.0,FLEX,9.0,1.0
+['WR/TE'],J. Meyers,,1.0,,WR/TE,9.0,1.0
+['BE (RB)'],J. Mixon,1.0,1.0,1.0,RB,3.0,1.0
+['BE (WR)'],J. Reed,,1.0,1.0,,,1.0
+['BE (WR)'],J. Jennings,,1.0,1.0,,,1.0
+"['BE (QB)', 'QB']",J. Love,,1.0,1.0,,,1.0
+['BE (RB)'],J. Mason,,1.0,1.0,,,1.0
+['BE (QB)'],J. McCarthy,,,1.0,,,1.0
+['BE (WR)'],J. Downs,,1.0,1.0,,,1.0
+['FLEX'],J. Dobbins,1.0,1.0,1.0,RB,12.0,1.0
+['QB'],J. Fields,,1.0,1.0,QB,2.0,1.0
+['BE (TE)'],J. Ferguson,,,1.0,,,1.0
+['BE (RB)'],J. Ford,,,1.0,,,1.0
+['BE (QB)'],J. Goff,,,1.0,,,1.0
+['QB'],J. Herbert,1.0,1.0,1.0,QB,2.0,1.0
+['BE (WR)'],J. Higgins,,1.0,1.0,FLEX,5.0,1.0
+['RB'],J. Croskey-Merritt,1.0,1.0,1.0,,,1.0
+['QB'],D. Maye,,1.0,1.0,,,1.0
+['BE (TE)'],D. Kincaid,,,1.0,,,1.0
+['BE (TE)'],D. Goedert,,,1.0,,,1.0
+"['QB', 'BE (QB)']",C. Williams,,1.0,1.0,,,1.0
+['BE (WR)'],C. Tillman,,,1.0,,,1.0
+"['FLEX', 'BE (WR)']",D. Samuel,,1.0,1.0,,,1.0
+[],D. Njoku,1.0,1.0,,,,1.0
+['WR/TE'],E. Engram,1.0,1.0,1.0,,,1.0
+['WR'],E. Egbuka,,1.0,1.0,FLEX,9.0,1.0
+"['BE (QB)', 'QB']",D. Prescott,,1.0,1.0,QB,2.0,1.0
+['BE (WR)'],H. Brown,,,1.0,,,1.0
+['BE (TE)'],H. Henry,,,1.0,,,1.0
+['RB'],I. Pacheco,1.0,1.0,1.0,RB,12.0,1.0
+['WR/TE'],M. Andrews,1.0,1.0,1.0,,,1.0
+['BE (TE)'],K. Pitts Sr.,,,1.0,,,1.0
+['BE (WR)'],R. Pearsall,,1.0,,,,1.0
+"['RB', 'FLEX']",R. Harvey,1.0,1.0,1.0,FLEX,19.0,1.0
+['BE (RB)'],Q. Judkins,,1.0,1.0,,,1.0
+['BE (RB)'],N. Harris,,,1.0,,,1.0
+"['FLEX', 'WR']",M. Golden,1.0,,1.0,,,1.0
+['WR/TE'],M. Pittman Jr.,1.0,1.0,1.0,WR/TE,10.0,1.0
+['BE (QB)'],M. Stafford,,,1.0,,,1.0
+['BE (RB)'],J. Wright,,,1.0,,,1.0
+['QB'],K. Murray,1.0,1.0,1.0,QB,5.0,1.0
+"['FLEX', 'BE (RB)']",K. Johnson,,1.0,1.0,RB,10.0,1.0
+"['WR/TE', 'BE (WR)']",K. Coleman,,1.0,1.0,,,1.0
+['BE (WR)'],K. Allen,,1.0,1.0,WR,2.0,1.0
+['BE (WR)'],K. Allen,,1.0,1.0,WR,2.0,1.0
+"['FLEX', 'BE (WR)']",K. Shakir,1.0,1.0,1.0,,,1.0
+['BE (RB)'],T. Benson,,,1.0,,,1.0
+['D/ST'],Steelers D/ST,,,1.0,,,1.0
+['BE (RB)'],T. Etienne Jr.,,1.0,,FLEX,9.0,1.0
+['BE (RB)'],T. Bigsby,,1.0,1.0,,,1.0
+['RB'],R. Stevenson,1.0,1.0,1.0,,,1.0
+['BE (WR)'],R. Shaheed,,,1.0,,,1.0
+['BE (RB)'],R. White,,1.0,1.0,,,1.0
+['WR/TE'],S. Diggs,1.0,1.0,1.0,,,1.0
+"['WR/TE', 'FLEX']",T. Kelce,1.0,1.0,1.0,FLEX,3.0,1.0
+['BE (TE)'],T. Kraft,,,1.0,,,1.0
+['BE (QB)'],T. Tagovailoa,,,1.0,,,1.0
+['BE (RB)'],T. Spears,,1.0,1.0,,,1.0
+['RB'],T. Tracy Jr.,1.0,1.0,1.0,,,1.0
+['BE (TE)'],T. Warren,,1.0,1.0,,,1.0
+['D/ST'],Vikings D/ST,,,1.0,D/ST,1.0,1.0
+['D/ST'],Texans D/ST,1.0,1.0,1.0,D/ST,3.0,1.0
+['BE (WR)'],X. Legette,,,1.0,,,1.0
+['BE (RB)'],Z. Charbonnet,,,1.0,,,1.0
+,49ers D/ST,,,,D/ST,1.0,
+,A. Ekeler(RB),,,,BE,7.0,
+,A. Thielen(WR),,,,BE,1.0,
+,B. Allen(RB),,,,BE,4.0,
+,B. Nix(QB),,,,BE,2.0,
+,B. Robinson Jr.(RB),,,,BE,3.0,
+,Bills D/ST,,,,D/ST,1.0,
+,C. Ridley(WR),,,,BE,16.0,
+,C. Skattebo(RB),,,,BE,5.0,
+,C. Tillman(WR),,,,BE,3.0,
+,Colts D/ST,,,,D/ST,1.0,
+,D. Maye(QB),,,,BE,1.0,
+,D. Mooney(WR),,,,BE,4.0,
+,D. Njoku(TE),,,,BE,2.0,
+,E. Engram(TE),,,,BE,3.0,
+,Eagles D/ST,,,,D/ST,1.0,
+,J. Addison(WR),,,,BE,7.0,
+,J. Croskey-Merritt(RB),,,,BE,13.0,
+,J. Downs(WR),,,,BE,2.0,
+,J. Ford(RB),,,,BE,3.0,
+,J. Jennings(WR),,,,BE,5.0,
+,J. Mason(RB),,,,BE,6.0,
+,J. Noel(WR),,,,BE,1.0,
+,J. Reed(WR),,,,BE,3.0,
+,K. Shakir(WR),,,,BE,7.0,
+,L. Burden III(WR),,,,BE,1.0,
+,Lions D/ST,,,,D/ST,1.0,
+,Lions D/ST,,,,D/ST,1.0,
+,M. Golden(WR),,,,BE,18.0,
+,N. Chubb(RB),,,,BE,3.0,
+,N. Harris(RB),,,,BE,5.0,
+,Patriots D/ST,,,,D/ST,1.0,
+,Q. Judkins(RB),,,,BE,6.0,
+,R. Pearsall(WR),,,,BE,12.0,
+,R. Shaheed(WR),,,,BE,6.0,
+,R. Stevenson(RB),,,,BE,6.0,
+,R. White(RB),,,,BE,4.0,
+,S. Diggs(WR),,,,BE,8.0,
+,Seahawks D/ST,,,,D/ST,1.0,
+,T. Allgeier(RB),,,,BE,3.0,
+,T. Benson(RB),,,,BE,4.0,
+,T. Bigsby(RB),,,,BE,6.0,
+,T. Harris(WR),,,,BE,1.0,
+,T. McMillan(WR),,,,BE,20.0,
+,T. McMillan(WR),,,,BE,20.0,
+,T. Spears(RB),,,,BE,2.0,
+,T. Tracy Jr.(RB),,,,BE,14.0,
+,Z. Charbonnet(RB),,,,BE,5.0,

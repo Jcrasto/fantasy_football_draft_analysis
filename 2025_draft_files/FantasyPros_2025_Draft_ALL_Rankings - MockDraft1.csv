@@ -1,0 +1,170 @@
+pos,player,cost,bye
+QB,J. Love,$1,5
+RB,S. Barkley,$87,9
+RB,A. Jeanty,$69,8
+WR,D. Smith,$11,9
+WR,E. Egbuka,$1,9
+WR/TE,M. Andrews,$1,7
+FLEX,T. Henderson,$24,14
+D/ST,Empty,-,-
+BE,J. Ferguson(TE),$1,10
+BE,H. Brown(WR),$1,10
+BE,Empty,-,-
+BE,Empty,-,-
+BE,Empty,-,-
+QB,B. Purdy,$1,14
+RB,D. Achane,$71,12
+RB,B. Irving,$49,9
+WR,A. Brown,$61,9
+WR,J. Jeudy,$9,9
+WR/TE,R. Odunze,$2,5
+FLEX,R. Harvey,$1,12
+D/ST,Empty,-,-
+BE,J. Jennings(WR),$1,14
+BE,R. Shaheed(WR),$1,11
+BE,D. Kincaid(TE),$1,7
+BE,H. Henry(TE),$1,14
+BE,Empty,-,-
+QB,K. Murray,$1,8
+RB,D. Montgomery,$2,8
+RB,I. Pacheco,$1,10
+WR,B. Thomas Jr.,$62,8
+WR,M. Harrison Jr.,$19,8
+WR/TE,B. Bowers,$54,8
+FLEX,T. McBride,$55,8
+D/ST,Empty,-,-
+BE,D. Samuel(WR),$1,12
+BE,J. Higgins(WR),$1,6
+BE,T. Kraft(TE),$1,5
+BE,T. Tagovailoa(QB),$1,12
+BE,Empty,-,-
+QB,J. Hurts,$39,9
+RB,J. Taylor,$59,11
+RB,C. Brown,$50,10
+WR,M. Evans,$21,9
+WR,C. Olave,$1,11
+WR/TE,E. Engram,$1,12
+FLEX,C. Hubbard,$23,14
+D/ST,Empty,-,-
+BE,C. Williams(QB),$1,5
+BE,T. Spears(RB),$1,10
+BE,D. Goedert(TE),$1,9
+BE,C. Stroud(QB),$1,6
+BE,Empty,-,-
+QB,D. Prescott,$1,10
+RB,C. McCaffrey,$81,14
+RB,J. Cook,$35,7
+WR,A. St. Brown,$73,8
+WR,M. Golden,$1,5
+WR/TE,J. Addison,$1,6
+FLEX,T. Pollard,$2,10
+D/ST,Empty,-,-
+BE,T. Warren(TE),$1,11
+BE,Z. Charbonnet(RB),$1,8
+BE,K. Pitts Sr.(TE),$1,5
+BE,Empty,-,-
+BE,Empty,-,-
+QB,J. Fields,$1,9
+RB,B. Robinson,$81,5
+RB,O. Hampton,$29,12
+WR,M. Nabers,$79,14
+WR,T. McMillan,$2,14
+WR/TE,M. Pittman Jr.,$1,11
+FLEX,J. Dobbins,$1,12
+D/ST,Empty,-,-
+BE,T. Bigsby(RB),$1,8
+BE,T. Benson(RB),$1,8
+BE,J. Ford(RB),$1,9
+BE,Empty,-,-
+BE,Empty,-,-
+QB,J. Allen,$42,7
+RB,T. Tracy Jr.,$1,14
+RB,J. Williams,$1,10
+WR,G. Wilson,$36,9
+WR,T. McLaurin,$33,12
+WR/TE,G. Kittle,$30,14
+FLEX,Z. Flowers,$11,7
+D/ST,Empty,-,-
+BE,J. Daniels(QB),$41,12
+BE,K. Coleman(WR),$1,7
+BE,J. Mason(RB),$1,6
+BE,J. Wright(RB),$1,12
+BE,M. Stafford(QB),$1,8
+QB,J. Burrow,$27,10
+RB,J. Gibbs,$81,8
+RB,K. Williams,$35,8
+WR,L. McConkey,$41,12
+WR,G. Pickens,$6,10
+WR/TE,J. Williams,$3,8
+FLEX,C. Kupp,$1,8
+D/ST,Empty,-,-
+BE,K. Johnson(RB),$1,5
+BE,K. Allen(WR),$1,12
+BE,Q. Judkins(RB),$1,9
+BE,J. Blue(RB),$1,10
+BE,N. Harris(RB),$1,12
+QB,L. Jackson,$45,7
+RB,J. Croskey-Merritt,$1,12
+RB,A. Ekeler,$1,12
+WR,N. Collins,$62,6
+WR,T. Hill,$38,12
+WR/TE,D. Adams,$43,8
+FLEX,S. LaPorta,$4,8
+D/ST,Empty,-,-
+BE,D. Mooney(WR),$1,5
+BE,J. Goff(QB),$1,8
+BE,B. Allen(RB),$1,9
+BE,B. Tuten(RB),$1,8
+BE,Empty,-,-
+QB,P. Mahomes,$4,10
+RB,K. Walker III,$21,8
+RB,J. Warren,$1,5
+WR,J. Chase,$85,10
+WR,C. Lamb,$79,10
+WR/TE,J. Waddle,$3,12
+FLEX,T. Hockenson,$1,6
+D/ST,Texans D/ST,$1,6
+BE,J. Mixon(RB),$1,6
+BE,J. Downs(WR),$1,11
+BE,C. Loveland(TE),$1,5
+BE,C. Tillman(WR),$1,9
+BE,Empty,-,-
+QB,B. Nix,$1,12
+RB,A. Kamara,$30,11
+RB,A. Jones Sr.,$1,6
+WR,D. London,$53,5
+WR,J. Smith-Njigba,$35,8
+WR/TE,X. Worthy,$15,10
+FLEX,D. Moore,$13,5
+D/ST,Steelers D/ST,$1,5
+BE,D. Metcalf(WR),$15,5
+BE,R. Rice(WR),$20,10
+BE,C. Sutton(WR),$14,12
+BE,K. Shakir(WR),$1,7
+BE,C. Skattebo(RB),$1,14
+QB,J. Herbert,$1,12
+RB,J. Jacobs,$52,5
+RB,D. Henry,$53,7
+WR,T. Higgins,$45,10
+WR,C. Godwin,$1,9
+WR/TE,S. Diggs,$1,14
+FLEX,J. Conner,$30,8
+D/ST,Broncos D/ST,$1,12
+BE,D. Swift(RB),$12,5
+BE,J. Reed(WR),$1,5
+BE,R. White(RB),$1,9
+BE,X. Legette(WR),$1,14
+BE,Empty,-,-
+QB,D. Maye,$1,14
+RB,B. Hall,$14,9
+RB,R. Stevenson,$1,14
+WR,J. Jefferson,$84,6
+WR,P. Nacua,$77,8
+WR/TE,C. Ridley,$16,10
+FLEX,T. Kelce,$1,10
+D/ST,Vikings D/ST,$1,6
+BE,J. McCarthy(QB),$1,6
+BE,A. Thielen(WR),$1,14
+BE,Empty,-,-
+BE,Empty,-,-
+BE,Empty,-,-
